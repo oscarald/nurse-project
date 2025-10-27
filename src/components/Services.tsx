@@ -1,5 +1,7 @@
-import { Card, CardContent } from "./ui/card";
-import Image from "next/image";
+//import { Card, CardContent } from "./ui/card";
+//import Image from "next/image";
+
+import { Button } from "./ui/button";
 
 const Services = () => {
   const allServices = [
@@ -26,24 +28,30 @@ const Services = () => {
     },
   ];
   return (
-    <div>
-      <div>Servicios Ofrecidos</div>
-      <div>
+    <div className="my-6">
+      <div className="text-4xl text-center font-bold">Servicios Ofrecidos</div>
+      <div className="my-1.5 text-xl text-center text-gray-500">
         Ofrecemos una amplia gama de servicios de cuidado para adaptarnos a tus
         necesidades
       </div>
-      <div className="flex gap-10 text-center justify-center my-2 container mx-auto">
+      <div className="flex gap-10 text-center justify-center my-6 container mx-auto">
         {allServices.map((val) => (
-          <Card key={val.id} className="overflow-hidden">
-            <CardContent className="relative w-full h-full">
-              <Image
-                src={val.image}
-                alt={val.description}
-                fill
-                className="object-cover transition-transform duration-300 hover:scale-[1.02]"
-              />
-            </CardContent>
-          </Card>
+          <div className="w-full max-w-md mx-auto">
+          <div className="bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl dark:bg-gray-950">
+            <img
+              src={val.image}
+              alt="Product Image"
+              width={600}
+              height={400}
+              className="w-full h-64 object-cover"
+              style={{ aspectRatio: "600/400", objectFit: "cover" }}
+            />
+            <div className="p-4 space-y-2">
+              <h3 className="text-xl font-semibold">{val.title}</h3>
+              <p className="text-gray-500 dark:text-gray-400">{val.description}.</p>
+            </div>
+          </div>
+        </div>
         ))}
       </div>
     </div>

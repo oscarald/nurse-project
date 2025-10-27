@@ -2,7 +2,7 @@ import { Button } from "./ui/button";
 
 function Hero() {
   return (
-    <div className="grid content-end my-2 h-96 py-6 px-10 gap-8 bg-[url('/image/nurse.jpg')] bg-cover bg-center bg-gray-400 bg-blend-multiply">
+    <div className="grid content-end my-2 h-80 py-6 px-10 gap-8 bg-[url('/image/logo.jpeg')]  bg-center bg-gray-400 bg-blend-multiply">
       <div className="text-4xl font-bold text-white">
         Conecta con Cuidadore de Confianza
       </div>
